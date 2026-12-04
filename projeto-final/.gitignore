@@ -1,0 +1,31 @@
+# Ambiente Python
+.venv/
+__pycache__/
+*.pyc
+
+# Temporários do LaTeX
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+_minted*/
+
+# Binários compilados (recriar com `make` em meta/)
+meta/rko_bppc
+*.o
+meta/RKO_Cpp_v2.0/Program/runRKO
+
+# Saídas de testes locais
+meta/*.sol
+*.png.tmp
+
+# Material que não é código (artigo, documentos, resultados, .dat gerados) fica só local.
+# resultados/, docs/, artigo/ e ampl/dat são atalhos para dentro de material/.
+material/
+/resultados
+/docs
+/artigo
+/ampl/dat
